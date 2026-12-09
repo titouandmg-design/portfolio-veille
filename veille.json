@@ -524,6 +524,50 @@
       }
     },
     {
+      "date": "2026-11-23",
+      "theme": "aiops",
+      "sujet": {
+        "fr": "VMware Cloud Foundation : l'IA agentic pour le diagnostic réseau et la flow analysis",
+        "en": "VMware Cloud Foundation: agentic AI for network diagnostics and flow analysis"
+      },
+      "source": "VMware Cloud Foundation",
+      "url": "https://blogs.vmware.com/cloud-foundation/2026/11/23/agentic-ai-for-enhanced-network-operations-in-vmware-cloud-foundation",
+      "appris": {
+        "fr": "Le 23 novembre, VMware a publié une exploration des capacités d'IA agentic dans Cloud Foundation : agents BGP, datapath, Edge/VNA, NSX upgrade readiness et flow analysis via intégrations MCP (NSX Manager, VCF Ops for Networks, Log Insight).",
+        "en": "On 23 November, VMware published an exploration of agentic AI capabilities in Cloud Foundation: BGP, datapath, Edge/VNA, NSX upgrade readiness and flow analysis agents via MCP integrations (NSX Manager, VCF Ops for Networks, Log Insight)."
+      },
+      "interet": {
+        "fr": "L'approche reste centrée sur le diagnostic et les recommandations, l'opérateur valide avant d'appliquer un changement.",
+        "en": "The approach remains focused on diagnosis and recommendations, with the operator validating before applying a change."
+      },
+      "action": {
+        "fr": "Tester des agents IA agentic sur le réseau de la mairie avec Zabbix 8.0 LTS et MCP",
+        "en": "Test agentic AI agents on the town hall network with Zabbix 8.0 LTS and MCP"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "aiops",
+      "sujet": {
+        "fr": "Honeycomb : Goal Agents et Personal Agents pour la supervision SRE dans l'ère de l'IA",
+        "en": "Honeycomb: Goal Agents and Personal Agents for SRE monitoring in the AI era"
+      },
+      "source": "Honeycomb.io",
+      "url": "https://honeycomb.io/blog/honeycomb-ai-sre-agents-generally-available",
+      "appris": {
+        "fr": "Le 1er décembre, Honeycomb a généralisé ses agents SRE IA : Goal Agents (travaillent vers des objectifs d'équipe) et Personal Agents (répondent aux questions au besoin). Célébration du 4ème anniversaire de la trace.",
+        "en": "On 1 December, Honeycomb generalised its AI SRE agents: Goal Agents (work toward team goals) and Personal Agents (answer on-demand questions). Celebrated the 4th anniversary of the trace."
+      },
+      "interet": {
+        "fr": "Les agents sont liés à des requêtes, traces ou déploiements spécifiques via Honeycomb Intelligence, Slack ou MCP.",
+        "en": "Agents are linked to specific queries, traces or deploys via Honeycomb Intelligence, Slack or MCP."
+      },
+      "action": {
+        "fr": "Explorer l'intégration Goal Agents avec Zabbix et les alertes critiques",
+        "en": "Explore Goal Agents integration with Zabbix and critical alerts"
+      }
+    },
+    {
       "date": "2026-11-05",
       "theme": "aiops",
       "sujet": {
