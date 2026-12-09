@@ -1,10 +1,36 @@
 {
   "version": 2,
-  "updated": "2026-11-17",
+  "updated": "2026-12-09",
   "themes": {
     "aiops": {
       "name": "AIOps",
       "news": [
+        {
+          "date": "2026-11-23",
+          "title": {
+            "fr": "VMware Cloud Foundation : l'IA agentic pour le diagnostic réseau et la flow analysis",
+            "en": "VMware Cloud Foundation: agentic AI for network diagnostics and flow analysis"
+          },
+          "text": {
+            "fr": "Le 23 novembre 2026, VMware a publié sur son blog une exploration des capacités d'IA agentic pour la supervision du réseau dans VMware Cloud Foundation (VCF). Les agents spécialisés peuvent investiguer des problèmes de réseau en chaîne : débogage BGP, troubleshooting du datapath, capacité Edge/VNA, préparation aux upgrades NSX et flow analysis. Ils s'appuient sur des intégrations MCP vers NSX Manager, VCF Operations for Networks, Log Insight et un sandbox Python. L'approche se concentre sur le diagnostic et les recommandations, l'opérateur valide avant d'appliquer un changement de configuration.",
+            "en": "On 23 November 2026, VMware published a blog post exploring agentic AI capabilities for network monitoring in VMware Cloud Foundation (VCF). Specialized agents can investigate network problems in a chain: BGP troubleshooting, datapath troubleshooting, Edge/VNA capacity, NSX upgrade readiness, and flow analysis. They rely on MCP integrations to NSX Manager, VCF Operations for Networks, Log Insight, and a Python sandbox. The approach focuses on diagnosis and recommendations, with the operator validating before applying any configuration change."
+          },
+          "source": "VMware Cloud Foundation",
+          "url": "https://blogs.vmware.com/cloud-foundation/2026/11/23/agentic-ai-for-enhanced-network-operations-in-vmware-cloud-foundation"
+        },
+        {
+          "date": "2026-12-01",
+          "title": {
+            "fr": "Honeycomb : Goal Agents et Personal Agents pour la supervision SRE dans l'ère de l'IA",
+            "en": "Honeycomb: Goal Agents and Personal Agents for SRE monitoring in the AI era"
+          },
+          "text": {
+            "fr": "Le 1er décembre 2026, Honeycomb a annoncé la généralisation de ses agents SRE IA : Goal Agents et Personal Agents. Les Goal Agents travaillent en arrière-plan vers des objectifs définis par l'équipe (veiller sur une release, améliorer l'instrumentation) et rapportent leurs constats liés à leur trace. Les Personal Agents répondent aux questions au besoin via Honeycomb Intelligence, Slack ou MCP. Chaque résultat est lié à une requête, une trace ou un déploiement spécifique. Goal Agents était en accès anticipé depuis le 4 novembre sous le nom Team Agents.",
+            "en": "On 1 December 2026, Honeycomb announced general availability of its AI SRE agents: Goal Agents and Personal Agents. Goal Agents work in the background toward team-set goals (watching a release, improving instrumentation) and report findings linked to their trace. Personal Agents answer on-demand questions via Honeycomb Intelligence, Slack or MCP. Every result links to a specific query, trace or deploy. Goal Agents was available in early access from 4 November under the name Team Agents."
+          },
+          "source": "Honeycomb.io",
+          "url": "https://honeycomb.io/blog/honeycomb-ai-sre-agents-generally-available"
+        },
         {
           "date": "2026-11-05",
           "title": {
